@@ -1,0 +1,94 @@
+{
+  "Console log": {
+    "prefix": "clg",
+    "body": ["console.log('$1', $1);"],
+    "description": "Console log with label"
+  },
+  "Console error": {
+    "prefix": "cer",
+    "body": ["console.error('$1', $1);"],
+    "description": "Console error with label"
+  },
+  "Console table": {
+    "prefix": "ctb",
+    "body": ["console.table($1);"],
+    "description": "Console table"
+  },
+  "Arrow function": {
+    "prefix": "afn",
+    "body": ["const $1 = ($2) => {", "  $0", "};"],
+    "description": "Arrow function"
+  },
+  "Async arrow function": {
+    "prefix": "aafn",
+    "body": ["const $1 = async ($2) => {", "  $0", "};"],
+    "description": "Async arrow function"
+  },
+  "Try catch": {
+    "prefix": "tryc",
+    "body": ["try {", "  $1", "} catch (error) {", "  console.error('$2', error);", "  $0", "}"],
+    "description": "Try catch block"
+  },
+  "Async try catch": {
+    "prefix": "atryc",
+    "body": [
+      "try {",
+      "  const $1 = await $2;",
+      "  $3",
+      "} catch (error) {",
+      "  console.error('$4', error);",
+      "  $0",
+      "}"
+    ],
+    "description": "Async try catch block"
+  },
+  "Import": {
+    "prefix": "imp",
+    "body": ["import { $2 } from '$1';"],
+    "description": "Import statement"
+  },
+  "Import default": {
+    "prefix": "impd",
+    "body": ["import $2 from '$1';"],
+    "description": "Import default"
+  },
+  "Export default": {
+    "prefix": "expd",
+    "body": ["export default $1;"],
+    "description": "Export default"
+  },
+  "Export named": {
+    "prefix": "expn",
+    "body": ["export { $1 };"],
+    "description": "Export named"
+  },
+  "Promise": {
+    "prefix": "prom",
+    "body": [
+      "new Promise((resolve, reject) => {",
+      "  $1",
+      "});"
+    ],
+    "description": "New Promise"
+  },
+  "Describe test": {
+    "prefix": "desc",
+    "body": [
+      "describe('$1', () => {",
+      "  it('$2', () => {",
+      "    $0",
+      "  });",
+      "});"
+    ],
+    "description": "Describe test block"
+  },
+  "It test": {
+    "prefix": "itt",
+    "body": [
+      "it('$1', () => {",
+      "  $0",
+      "});"
+    ],
+    "description": "It test block"
+  }
+}

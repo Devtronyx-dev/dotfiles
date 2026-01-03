@@ -1,0 +1,87 @@
+{
+  "Print debug": {
+    "prefix": "prd",
+    "body": ["print(f'$1: {$1}')"],
+    "description": "Print with f-string for debugging"
+  },
+  "Main function": {
+    "prefix": "main",
+    "body": [
+      "def main():",
+      "    $0",
+      "",
+      "",
+      "if __name__ == '__main__':",
+      "    main()"
+    ],
+    "description": "Main function template"
+  },
+  "Class": {
+    "prefix": "class",
+    "body": [
+      "class $1:",
+      "    \"\"\"$2\"\"\"",
+      "    ",
+      "    def __init__(self, $3):",
+      "        $0"
+    ],
+    "description": "Class template"
+  },
+  "Dataclass": {
+    "prefix": "dataclass",
+    "body": [
+      "from dataclasses import dataclass",
+      "",
+      "",
+      "@dataclass",
+      "class $1:",
+      "    \"\"\"$2\"\"\"",
+      "    $0"
+    ],
+    "description": "Dataclass template"
+  },
+  "Try except": {
+    "prefix": "tryex",
+    "body": [
+      "try:",
+      "    $1",
+      "except $2 as e:",
+      "    print(f'Error: {e}')",
+      "    $0"
+    ],
+    "description": "Try except block"
+  },
+  "Async function": {
+    "prefix": "adef",
+    "body": [
+      "async def $1($2):",
+      "    \"\"\"$3\"\"\"",
+      "    $0"
+    ],
+    "description": "Async function"
+  },
+  "Type hints function": {
+    "prefix": "tdef",
+    "body": [
+      "def $1($2) -> $3:",
+      "    \"\"\"$4\"\"\"",
+      "    $0"
+    ],
+    "description": "Function with type hints"
+  },
+  "Pytest test": {
+    "prefix": "test",
+    "body": [
+      "def test_$1():",
+      "    # Arrange",
+      "    $2",
+      "    ",
+      "    # Act",
+      "    $3",
+      "    ",
+      "    # Assert",
+      "    assert $0"
+    ],
+    "description": "Pytest test function"
+  }
+}

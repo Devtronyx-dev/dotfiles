@@ -1,0 +1,50 @@
+[user]
+	name = Rian Ribeiro
+	email = devtronyx@gmail.com
+[init]
+	defaultBranch = main
+[core]
+	editor = code --wait
+	autocrlf = input
+	excludesfile = /home/rian-ribeiro/.gitignore_global
+[color]
+	ui = auto
+[alias]
+	st = status
+	co = checkout
+	br = branch
+	ci = commit
+	unstage = reset HEAD --
+	last = log -1 HEAD
+	visual = log --oneline --graph --decorate --all
+	amend = commit --amend --no-edit
+	undo = reset --soft HEAD~1
+[pull]
+	rebase = true
+[rebase]
+	autoStash = true
+[fetch]
+	prune = true
+[push]
+	default = current
+	autoSetupRemote = true
+[help]
+	autocorrect = 10
+[rerere]
+	enabled = true
+[diff]
+	tool = vscode
+	colorMoved = zebra
+	algorithm = histogram
+[difftool "vscode"]
+	cmd = code --wait --diff $LOCAL $REMOTE
+[merge]
+	tool = vscode
+[mergetool "vscode"]
+	cmd = code --wait $MERGED
+[commit]
+	verbose = true
+[log]
+	date = relative
+[branch]
+	sort = -committerdate

@@ -1,0 +1,33 @@
+# Dotfiles gitignore
+
+# Backup directories
+dotfiles_backup_*
+
+# SSH private keys (NEVER commit these!)
+ssh/id_*
+ssh/*.pem
+ssh/known_hosts
+ssh/authorized_keys
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Sensitive data
+*.key
+*.cert
+*.p12
+*.pfx
+
+# Local only
+local/
